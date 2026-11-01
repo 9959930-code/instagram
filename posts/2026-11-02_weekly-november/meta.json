@@ -1,7 +1,7 @@
 {
  "post": "weekly-november",
  "publish_at": "2026-11-02T08:00:00+09:00",
- "status": "publishing",
+ "status": "published",
  "images": [
   "01.jpg",
   "02.jpg",
@@ -22,5 +22,8 @@
  ],
  "approved_at": "2026-10-31",
  "claimed_by": "github",
- "claimed_at": "2026-11-01T23:02:04+00:00"
+ "claimed_at": "2026-11-01T23:02:04+00:00",
+ "media_id": "17903328999604686",
+ "permalink": "https://www.instagram.com/p/DfN3hVbj7Ta/",
+ "published_at": "2026-11-01T23:03:25+00:00"
 }
