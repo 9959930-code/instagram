@@ -1,7 +1,7 @@
 {
  "post": "weekly-november",
  "publish_at": "2026-11-02T08:00:00+09:00",
- "status": "approved",
+ "status": "publishing",
  "images": [
   "01.jpg",
   "02.jpg",
@@ -20,5 +20,7 @@
   "11월 8일 끝나는 노원달빛산책(당현천, 17시 30분~22시)과 서서울미술관 김희천 두더지들(무료, 월요일 휴관)",
   "같이 갈 사람 태그하고 저장해 두기 안내와 정보·사진 출처"
  ],
- "approved_at": "2026-10-31"
+ "approved_at": "2026-10-31",
+ "claimed_by": "github",
+ "claimed_at": "2026-11-01T23:02:04+00:00"
 }
