@@ -2,9 +2,10 @@
  "video": "reel.mp4",
  "thumb_offset_ms": 3500,
  "publish_at": "2026-12-11T19:00:00+09:00",
- "status": "publishing",
+ "status": "published",
  "series": "n100",
  "episode": "ep06",
- "claimed_by": "mac",
- "claimed_at": "2026-12-11T19:04:39"
+ "media_id": "17928729642443923",
+ "permalink": "https://www.instagram.com/reel/DgzeWzvhNAk/",
+ "published_at": "2026-12-11T19:06:13"
 }
