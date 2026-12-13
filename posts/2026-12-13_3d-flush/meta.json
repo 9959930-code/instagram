@@ -2,9 +2,10 @@
  "video": "reel.mp4",
  "thumb_offset_ms": 10500,
  "publish_at": "2026-12-13T12:00:00+09:00",
- "status": "publishing",
+ "status": "published",
  "series": "3d",
  "episode": "flush",
- "claimed_by": "mac",
- "claimed_at": "2026-12-13T12:04:27"
+ "media_id": "18068930390520990",
+ "permalink": "https://www.instagram.com/reel/Dg33vOqOY-N/",
+ "published_at": "2026-12-13T12:05:06"
 }
