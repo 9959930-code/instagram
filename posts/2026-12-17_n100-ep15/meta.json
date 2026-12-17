@@ -2,9 +2,10 @@
  "video": "reel.mp4",
  "thumb_offset_ms": 8700,
  "publish_at": "2026-12-17T19:00:00+09:00",
- "status": "publishing",
+ "status": "published",
  "series": "n100",
  "episode": "ep15",
- "claimed_by": "mac",
- "claimed_at": "2026-12-17T19:03:53"
+ "media_id": "17979344688188208",
+ "permalink": "https://www.instagram.com/reel/DhC6_6Twu5o/",
+ "published_at": "2026-12-17T19:05:16"
 }
