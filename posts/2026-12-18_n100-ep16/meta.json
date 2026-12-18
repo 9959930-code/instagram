@@ -2,9 +2,8 @@
  "video": "reel.mp4",
  "thumb_offset_ms": 7300,
  "publish_at": "2026-12-18T19:00:00+09:00",
- "status": "publishing",
+ "status": "failed",
  "series": "n100",
  "episode": "ep16",
- "claimed_by": "mac",
- "claimed_at": "2026-12-19T05:44:50"
+ "error": "[Errno 54] Connection reset by peer"
 }
